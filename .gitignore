@@ -1,0 +1,10 @@
+
+# Standard studio ignore rules (3 Sep 2026 audit)
+.env
+.env.*
+!.env.example
+!.env.sample
+.DS_Store
+excalidraw.log
+firebase-debug.log
+.claude/settings.local.json
